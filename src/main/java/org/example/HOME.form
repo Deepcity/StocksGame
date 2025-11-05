@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="org.example.HOME">
+  <grid id="27dc6" binding="HOME" layout-manager="FormLayout">
+    <rowspec value="top:20dlu:noGrow"/>
+    <rowspec value="top:300dlu:noGrow"/>
+    <rowspec value="center:20dlu:noGrow"/>
+    <colspec value="fill:100dlu:noGrow"/>
+    <colspec value="left:100dlu:noGrow"/>
+    <colspec value="fill:100dlu:noGrow"/>
+    <colspec value="left:100dlu:noGrow"/>
+    <colspec value="fill:100dlu:noGrow"/>
+    <colspec value="fill:100dlu:noGrow"/>
+    <constraints>
+      <xy x="25" y="43" width="1202" height="556"/>
+    </constraints>
+    <properties/>
+    <border type="none" title=""/>
+    <children>
+      <grid id="7e458" binding="mainWin" layout-manager="CardLayout" hgap="0" vgap="0">
+        <constraints>
+          <grid row="1" column="0" row-span="1" col-span="6" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+          <forms defaultalign-vert="false"/>
+        </constraints>
+        <properties>
+          <alignmentX value="0.0"/>
+          <alignmentY value="0.0"/>
+          <autoscrolls value="false"/>
+          <focusTraversalPolicyProvider value="false"/>
+          <inheritsPopupMenu value="true"/>
+        </properties>
+        <border type="line"/>
+        <children>
+          <grid id="58fda" binding="bankPanel" layout-manager="FormLayout">
+            <rowspec value="center:d:grow"/>
+            <colspec value="fill:d:grow"/>
+            <constraints>
+              <card name="Bank"/>
+            </constraints>
+            <properties>
+              <background color="-12828863"/>
+              <foreground color="-4473925"/>
+            </properties>
+            <border type="none"/>
+            <children/>
+          </grid>
+          <grid id="d2f14" binding="stockPanel" layout-manager="FormLayout">
+            <rowspec value="center:d:grow"/>
+            <colspec value="fill:d:grow"/>
+            <constraints>
+              <card name="Stock"/>
+            </constraints>
+            <properties>
+              <background color="-4473925"/>
+              <enabled value="true"/>
+            </properties>
+            <border type="none"/>
+            <children/>
+          </grid>
+          <grid id="8c862" binding="casinoPanel" layout-manager="FormLayout">
+            <rowspec value="center:d:grow"/>
+            <colspec value="fill:d:grow"/>
+            <constraints>
+              <card name="Casino"/>
+            </constraints>
+            <properties>
+              <background color="-13120445"/>
+            </properties>
+            <border type="none"/>
+            <children/>
+          </grid>
+          <grid id="a326e" binding="propertyPanel" layout-manager="FormLayout">
+            <rowspec value="center:d:grow"/>
+            <colspec value="fill:d:grow"/>
+            <constraints>
+              <card name="Property"/>
+            </constraints>
+            <properties>
+              <background color="-435983"/>
+            </properties>
+            <border type="none"/>
+            <children/>
+          </grid>
+          <grid id="d439b" binding="brickPanel" layout-manager="FormLayout">
+            <rowspec value="center:d:grow"/>
+            <colspec value="fill:d:grow"/>
+            <constraints>
+              <card name="Brick"/>
+            </constraints>
+            <properties>
+              <background color="-2495192"/>
+            </properties>
+            <border type="none"/>
+            <children/>
+          </grid>
+        </children>
+      </grid>
+      <grid id="36be1" binding="info" layout-manager="FormLayout">
+        <rowspec value="center:d:grow"/>
+        <colspec value="fill:d:grow"/>
+        <constraints>
+          <grid row="2" column="0" row-span="1" col-span="2" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+          <forms defaultalign-vert="false"/>
+        </constraints>
+        <properties>
+          <background color="-12565948"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <component id="165f3" class="javax.swing.JTextPane" binding="textPane2" default-binding="true">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="6" hsize-policy="6" anchor="0" fill="3" indent="0" use-parent-layout="false">
+                <preferred-size width="150" height="50"/>
+              </grid>
+              <forms defaultalign-horz="false" defaultalign-vert="false"/>
+            </constraints>
+            <properties/>
+          </component>
+        </children>
+      </grid>
+      <grid id="94691" binding="controlList" layout-manager="FormLayout">
+        <rowspec value="center:20dlu:noGrow"/>
+        <colspec value="fill:d:grow"/>
+        <colspec value="fill:d:grow"/>
+        <colspec value="fill:d:grow"/>
+        <colspec value="fill:d:grow"/>
+        <colspec value="fill:d:grow"/>
+        <colspec value="fill:d:grow"/>
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="6" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+          <forms defaultalign-vert="false"/>
+        </constraints>
+        <properties/>
+        <border type="none" title=""/>
+        <children>
+          <component id="beeda" class="javax.swing.JButton" binding="股市Button" default-binding="true">
+            <constraints>
+              <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+              <forms defaultalign-vert="false"/>
+            </constraints>
+            <properties>
+              <borderPainted value="true"/>
+              <contentAreaFilled value="true"/>
+              <text value="股市"/>
+            </properties>
+          </component>
+          <component id="b5dbc" class="javax.swing.JButton" binding="财产配置Button" default-binding="true">
+            <constraints>
+              <grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+              <forms defaultalign-vert="false"/>
+            </constraints>
+            <properties>
+              <text value="财产配置"/>
+            </properties>
+          </component>
+          <component id="d40a3" class="javax.swing.JButton" binding="搬砖赚钱Button" default-binding="true">
+            <constraints>
+              <grid row="0" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+              <forms defaultalign-vert="false"/>
+            </constraints>
+            <properties>
+              <text value="搬砖赚钱"/>
+            </properties>
+            <clientProperties>
+              <html.disable class="java.lang.Boolean" value="false"/>
+            </clientProperties>
+          </component>
+          <component id="b93bb" class="javax.swing.JButton" binding="设置Button" default-binding="true">
+            <constraints>
+              <grid row="0" column="5" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+              <forms defaultalign-vert="false"/>
+            </constraints>
+            <properties>
+              <horizontalAlignment value="0"/>
+              <text value="设置"/>
+            </properties>
+            <clientProperties>
+              <html.disable class="java.lang.Boolean" value="false"/>
+            </clientProperties>
+          </component>
+          <component id="d234b" class="javax.swing.JButton" binding="银行Button" default-binding="true">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+              <forms defaultalign-vert="false"/>
+            </constraints>
+            <properties>
+              <alignmentX value="0.0"/>
+              <alignmentY value="0.0"/>
+              <borderPainted value="true"/>
+              <focusPainted value="true"/>
+              <horizontalAlignment value="0"/>
+              <inheritsPopupMenu value="true"/>
+              <text value="银行"/>
+            </properties>
+          </component>
+          <component id="e45d0" class="javax.swing.JButton" binding="澳门Button" default-binding="true">
+            <constraints>
+              <grid row="0" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+              <forms defaultalign-vert="false"/>
+            </constraints>
+            <properties>
+              <text value="澳门"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <component id="792d3" class="javax.swing.JTextPane" binding="textPane1" default-binding="true">
+        <constraints>
+          <grid row="2" column="3" row-span="1" col-span="3" vsize-policy="6" hsize-policy="6" anchor="0" fill="3" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="50"/>
+          </grid>
+          <forms defaultalign-horz="false" defaultalign-vert="false"/>
+        </constraints>
+        <properties>
+          <background color="-4473925"/>
+          <caretColor color="-65793"/>
+          <focusable value="false"/>
+          <text value=""/>
+        </properties>
+      </component>
+    </children>
+  </grid>
+</form>
